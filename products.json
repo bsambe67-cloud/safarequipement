@@ -4,7 +4,6 @@
     "name": "Bac a linge",
     "category": "Salle de bain",
     "image": "products/produit-01.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -12,7 +11,6 @@
     "name": "Rangement accéssoires Bébé",
     "category": "Salle de bain",
     "image": "products/produit-02.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null,
     "variantGroup": "organisateur-bebe",
     "variantType": "color",
@@ -24,7 +22,6 @@
     "name": "Bac a linge (2)",
     "category": "Salle de bain",
     "image": "products/produit-03.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -32,7 +29,6 @@
     "name": "Etageaire Salle de bain",
     "category": "Salle de bain",
     "image": "products/produit-04.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": 9000
   },
   {
@@ -40,7 +36,6 @@
     "name": "Tapis anti dérapant Salle de bain",
     "category": "Salle de bain",
     "image": "products/produit-05.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null,
     "variantGroup": "tapis-bain",
     "variantType": "color",
@@ -52,7 +47,6 @@
     "name": "Tapis anti dérapant Salle de bain (2)",
     "category": "Salle de bain",
     "image": "products/produit-06.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null,
     "variantGroup": "tapis-bain",
     "variantType": "color",
@@ -64,7 +58,6 @@
     "name": "Rangement accéssoires Bébé (2)",
     "category": "Salle de bain",
     "image": "products/produit-07.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null,
     "variantGroup": "organisateur-bebe",
     "variantType": "color",
@@ -76,7 +69,6 @@
     "name": "Tapis anti dérapant Salle de bain (3)",
     "category": "Salle de bain",
     "image": "products/produit-08.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null,
     "variantGroup": "tapis-bain",
     "variantType": "color",
@@ -88,7 +80,6 @@
     "name": "Port mouchoir mural",
     "category": "Salle de bain",
     "image": "products/produit-09.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null,
     "variantGroup": "porte-mouchoir-mural",
     "variantType": "gallery",
@@ -107,7 +98,6 @@
     "name": "Port mouchoir mural (2)",
     "category": "Salle de bain",
     "image": "products/produit-10.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null,
     "variantGroup": "porte-mouchoir-mural",
     "variantType": "gallery",
@@ -119,7 +109,6 @@
     "name": "Rangement accéssoires Bébé (3)",
     "category": "Salle de bain",
     "image": "products/produit-11.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null,
     "variantGroup": "organisateur-bebe",
     "variantType": "color",
@@ -131,7 +120,6 @@
     "name": "Port mouchoir mural (3)",
     "category": "Salle de bain",
     "image": "products/produit-12.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null,
     "variantGroup": "porte-mouchoir-mural",
     "variantType": "gallery",
@@ -143,7 +131,6 @@
     "name": "Tapis anti dérapant salle de bain (4)",
     "category": "Salle de bain",
     "image": "products/produit-13.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null,
     "variantGroup": "tapis-bain",
     "variantType": "color",
@@ -155,7 +142,6 @@
     "name": "Port mouchoir mural (4)",
     "category": "Salle de bain",
     "image": "products/produit-14.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null,
     "variantGroup": "porte-mouchoir-mural",
     "variantType": "gallery",
@@ -167,7 +153,6 @@
     "name": "Rangement accéssoires Bébé (4)",
     "category": "Salle de bain",
     "image": "products/produit-15.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null,
     "variantGroup": "organisateur-bebe",
     "variantType": "color",
@@ -179,7 +164,6 @@
     "name": "Pot de sucre",
     "category": "Cuisine",
     "image": "products/produit-16.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -187,7 +171,6 @@
     "name": "Rangement accéssoires Bébé (5)",
     "category": "Salle de bain",
     "image": "products/produit-17.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null,
     "variantGroup": "organisateur-bebe",
     "variantType": "color",
@@ -199,7 +182,6 @@
     "name": "Pot épice avec Etageaire",
     "category": "Rangement",
     "image": "products/produit-18.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -207,7 +189,6 @@
     "name": "Pot épice avec Etageaire (2)",
     "category": "Cuisine",
     "image": "products/produit-20.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -215,7 +196,6 @@
     "name": "Pot épice mural",
     "category": "Rangement",
     "image": "products/produit-21.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -223,7 +203,6 @@
     "name": "Pot épice mural (2)",
     "category": "Rangement",
     "image": "products/produit-22.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -231,7 +210,6 @@
     "name": "Pot épice mural (3)",
     "category": "Rangement",
     "image": "products/produit-23.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -239,7 +217,6 @@
     "name": "Thermos 3.2L",
     "category": "Cuisine",
     "image": "products/produit-24.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -247,7 +224,6 @@
     "name": "Coupe gateaux",
     "category": "Cuisine",
     "image": "products/produit-25.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -255,7 +231,6 @@
     "name": "Tache a Café, Thé",
     "category": "Cuisine",
     "image": "products/produit-26.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -263,7 +238,6 @@
     "name": "Rangement d'oeuf",
     "category": "Cuisine",
     "image": "products/produit-27.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -271,7 +245,6 @@
     "name": "Ensemble Huilier +3pots",
     "category": "Cuisine",
     "image": "products/produit-28.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -279,7 +252,6 @@
     "name": "Pot de conservation en verre",
     "category": "Rangement",
     "image": "products/produit-29.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": 4000
   },
   {
@@ -287,7 +259,6 @@
     "name": "Ensemble lunch box",
     "category": "Cuisine",
     "image": "products/produit-30.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -295,7 +266,6 @@
     "name": "Ensemble de bocaux en verre avec couvercles en bambou",
     "category": "Cuisine",
     "image": "products/produit-31.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -303,7 +273,6 @@
     "name": "thermos 1L",
     "category": "Cuisine",
     "image": "products/produit-32.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -311,7 +280,6 @@
     "name": "Pot de conservation en verre (3)",
     "category": "Cuisine",
     "image": "products/produit-33.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": 4000
   },
   {
@@ -319,7 +287,6 @@
     "name": "Boîtes hermétiques de rangement pour aliments secs",
     "category": "Rangement",
     "image": "products/produit-35.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": 12000
   },
   {
@@ -327,7 +294,6 @@
     "name": "Pot de conservation en verre",
     "category": "Cuisine",
     "image": "products/produit-36.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": 4000
   },
   {
@@ -335,7 +301,6 @@
     "name": "Tuppeware",
     "category": "Cuisine",
     "image": "products/produit-38.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": 25000
   },
   {
@@ -343,7 +308,6 @@
     "name": "Tuppeware (2)",
     "category": "Cuisine",
     "image": "products/produit-39.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": 25000
   },
   {
@@ -351,7 +315,6 @@
     "name": "Pot de conservation en verre",
     "category": "Cuisine",
     "image": "products/produit-45.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": 4000
   },
   {
@@ -359,7 +322,6 @@
     "name": "Pol en acier inoxidable",
     "category": "Cuisine",
     "image": "products/produit-48.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": 6000
   },
   {
@@ -367,7 +329,6 @@
     "name": "Bol a salade ou fruit",
     "category": "Vaisselle",
     "image": "products/produit-49.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": 6000
   },
   {
@@ -375,7 +336,6 @@
     "name": "Assiéte Belle",
     "category": "Vaisselle",
     "image": "products/produit-50.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": 6000
   },
   {
@@ -383,7 +343,6 @@
     "name": "Assiéte Céramique",
     "category": "Vaisselle",
     "image": "products/produit-51.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": 7500
   },
   {
@@ -391,7 +350,6 @@
     "name": "Panier a pain",
     "category": "Cuisine",
     "image": "products/produit-52.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": 4000
   },
   {
@@ -399,7 +357,6 @@
     "name": "Bocal en verre pour spaghetti avec couvercle en bambou",
     "category": "Cuisine",
     "image": "products/produit-53.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -407,7 +364,6 @@
     "name": "Pot de conservation en verre (6)",
     "category": "Cuisine",
     "image": "products/produit-54.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": 4000
   },
   {
@@ -415,7 +371,6 @@
     "name": "Pot de conservation en verre (7)",
     "category": "Cuisine",
     "image": "products/produit-55.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": 4000
   },
   {
@@ -423,7 +378,6 @@
     "name": "Bocal de conservation pour graines et aliments secs",
     "category": "Cuisine",
     "image": "products/produit-56.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -431,7 +385,6 @@
     "name": "Grand bocal en verre avec couvercle en bambou",
     "category": "Cuisine",
     "image": "products/produit-57.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -439,7 +392,6 @@
     "name": "Service de table",
     "category": "Vaisselle",
     "image": "products/produit-58.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": 40000
   },
   {
@@ -447,7 +399,6 @@
     "name": "Pots à condiments en verre avec plateau et cuillères",
     "category": "Cuisine",
     "image": "products/produit-59.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -455,7 +406,6 @@
     "name": "Pots à condiments avec plateau en bambou",
     "category": "Cuisine",
     "image": "products/produit-60.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -463,7 +413,6 @@
     "name": "Boîtes alimentaires en verre avec couvercles clipsables",
     "category": "Cuisine",
     "image": "products/produit-61.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -471,7 +420,6 @@
     "name": "Mélange assiéte (2)",
     "category": "Rangement",
     "image": "products/produit-62.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -479,7 +427,6 @@
     "name": "Assiéte",
     "category": "Vaisselle",
     "image": "products/produit-63.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -487,7 +434,6 @@
     "name": "Assiéte céramique (2)",
     "category": "Vaisselle",
     "image": "products/produit-64.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -495,7 +441,6 @@
     "name": "Bol a cuisson en verre",
     "category": "Vaisselle",
     "image": "products/produit-66.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -503,7 +448,6 @@
     "name": "Thermos Assier inexidable 1L",
     "category": "Cuisine",
     "image": "products/produit-69.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -511,7 +455,6 @@
     "name": "Mélange assiéte (3)",
     "category": "Vaisselle",
     "image": "products/produit-71.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {
@@ -519,7 +462,6 @@
     "name": "Ensemble en verre",
     "category": "Vaisselle",
     "image": "products/produit-72.jpeg",
-    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
     "price": null
   },
   {

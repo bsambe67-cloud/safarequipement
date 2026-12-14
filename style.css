@@ -317,3 +317,10 @@ footer{gap:18px;flex-wrap:wrap}
 @media(min-width:901px){#primary-navigation{display:flex}}
 
 .footer-socials{position:static;inset:auto;flex-direction:row;background:transparent;padding:0;box-shadow:none}
+
+.product-info>h3{order:0;text-align:center}
+.product-info>.product-foot{order:1;justify-content:center;text-align:center}
+.product-info>.product-card-description,.product-info>.variant-picker,.product-info>.variant-space{order:2}
+.product-info>.product-actions{order:3}
+
+.product-card-description,.variant-picker>span{display:none}
