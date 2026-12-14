@@ -8,7 +8,7 @@
   },
   {
     "id": 2,
-    "name": "Rangement accéssoires Bébé",
+    "name": "Rangement accéssoire Bébé",
     "category": "Salle de bain",
     "image": "products/produit-02.jpeg",
     "price": null,
@@ -29,11 +29,16 @@
     "name": "Etageaire Salle de bain",
     "category": "Salle de bain",
     "image": "products/produit-04.jpeg",
+<<<<<<< HEAD
     "price": 9000
+=======
+    "description": "Un indispensable du quotidien, sélectionné pour rendre votre maison plus pratique et votre cuisine plus agréable.",
+    "price": 10000
+>>>>>>> 730a3f4cfa52deea44bb52a241c347090350dc4d
   },
   {
     "id": 5,
-    "name": "Tapis anti dérapant Salle de bain",
+    "name": "Tapis anti dérapant Salle de bains",
     "category": "Salle de bain",
     "image": "products/produit-05.jpeg",
     "price": null,
