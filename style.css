@@ -355,7 +355,7 @@ footer{gap:18px;flex-wrap:wrap}
   .engagement-card p{font-size:16px}
 }
 
-.product-card-description{display:block;min-height:0;overflow:visible}
+.product-card-description{display:none}
 .variant-picker>span{display:block}
 
 @media(max-width:700px){
