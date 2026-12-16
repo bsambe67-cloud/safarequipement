@@ -9,6 +9,12 @@
 @media(max-width:950px){.engagement-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.engagements{padding-left:7%;padding-right:7%}}
 @media(max-width:700px){.engagements{padding:60px 6%;scroll-margin-top:70px}.engagements-heading{margin-bottom:28px}.engagements-heading h2{font-size:32px}.engagements-heading p{font-size:12px}.engagement-grid{grid-template-columns:1fr;gap:12px}.engagement-card{min-height:0;padding:21px}.engagement-card h3{font-size:14px}}
 
+@media(max-width:700px){
+ .topline{flex-direction:column;justify-content:center;gap:4px;text-align:center;line-height:1.4}
+ .topline span:first-child{display:block}
+ .topline span:last-child{justify-content:center;flex-wrap:wrap;gap:4px}
+}
+
 /* Accueil : aperçu des cinq univers de la boutique */
 .hero-visual{align-items:center;min-width:0}
 .hero-showcase{position:relative;width:min(100%,490px);height:435px;margin:0 auto}
@@ -323,8 +329,6 @@ footer{gap:18px;flex-wrap:wrap}
 .product-info>.product-card-description,.product-info>.variant-picker,.product-info>.variant-space{order:2}
 .product-info>.product-actions{order:3}
 
-.product-card-description,.variant-picker>span{display:none}
-
 .engagements{padding:62px 2.7% 80px}
 .engagements-heading{max-width:none;margin:0 auto 46px}
 .engagements-heading h2{font-size:clamp(42px,4vw,58px);line-height:1.12;margin:20px 0 16px}
@@ -349,4 +353,20 @@ footer{gap:18px;flex-wrap:wrap}
   .engagement-icon{width:48px;height:48px;margin-bottom:14px}
   .engagement-card h3{font-size:16px}
   .engagement-card p{font-size:16px}
+}
+
+.product-card-description{display:block;min-height:0;overflow:visible}
+.variant-picker>span{display:block}
+
+@media(max-width:700px){
+  header{height:auto;min-height:70px;padding-block:6px}
+  .brand{gap:6px;font-size:clamp(11px,3.8vw,15px)}
+  .brand small{font-size:clamp(8px,2.6vw,10px);letter-spacing:0}
+  .head-actions{gap:0}
+  header .head-actions>.icon:first-child{display:grid;width:36px;height:40px;padding:4px}
+  header .mobile{width:40px;height:40px}
+  .cart-btn{width:56px;min-width:56px;justify-content:center;gap:3px;padding:7px}
+  .cart-btn svg{width:18px;height:18px}
+  .cart-btn b{width:16px;height:16px;font-size:9px}
+  .footer-brand{display:flex;flex:1 1 100%;justify-content:center}
 }
