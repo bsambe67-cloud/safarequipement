@@ -207,6 +207,10 @@ footer{font-size:13px}
 .checkout-modal .payment-choice label{display:flex;align-items:center;gap:6px;padding:8px 10px;border:1px solid #e4e7e8;border-radius:20px;background:#fbfaf8;font-size:12px;font-weight:600;color:#536273;cursor:pointer}
 .payment-choice input{width:14px;height:14px;margin:0;accent-color:#c98b28}
 .checkout-modal .payment-choice label:has(input:checked){border-color:#d9a33f;background:#fff8e9;color:var(--navy)}
+.payment-transfer-note{padding:12px 14px;border:1px solid #e8e2d5;border-radius:4px;background:#f7f5ef;color:#536273;font-size:12px;line-height:1.55}
+.payment-transfer-heading{display:flex;align-items:center;gap:8px;color:var(--navy)}
+.payment-transfer-heading span{font-size:16px;line-height:1}
+.payment-transfer-note p{margin:7px 0 0}
 @media(max-width:700px){
   .product-detail-overlay{padding:12px;align-items:flex-start}
   .product-detail{grid-template-columns:1fr;max-height:calc(100vh - 24px)}
