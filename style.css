@@ -374,3 +374,11 @@ footer{gap:18px;flex-wrap:wrap}
   .cart-btn b{width:16px;height:16px;font-size:9px}
   .footer-brand{display:flex;flex:1 1 100%;justify-content:center}
 }
+
+  /* Catégories : couleur uniforme pour tous les filtres */
+  .tabs button,
+  .tabs button.active,
+  .tabs button:hover{
+    background:var(--navy);
+    color:#fff;
+  }
