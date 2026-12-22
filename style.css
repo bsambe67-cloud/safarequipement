@@ -375,10 +375,26 @@ footer{gap:18px;flex-wrap:wrap}
   .footer-brand{display:flex;flex:1 1 100%;justify-content:center}
 }
 
-  /* Catégories : couleur uniforme pour tous les filtres */
-  .tabs button,
-  .tabs button.active,
-  .tabs button:hover{
-    background:var(--navy);
-    color:#fff;
-  }
+.tabs button:not(.active){
+  background:#edf1f4;
+  color:var(--navy);
+  border:1px solid #cfd8df;
+}
+
+.tabs button{
+  transition:background-color .16s ease,color .16s ease,border-color .16s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+
+.tabs button:not(.active):active,
+.tabs button:not(.active):focus-visible{
+  background:var(--navy);
+  color:#fff;
+  border-color:var(--navy);
+  animation:tab-flash .28s ease-out;
+}
+
+@keyframes tab-flash{
+  0%,100%{background:var(--navy)}
+  50%{background:#244e70}
+}
